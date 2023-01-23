@@ -1,0 +1,1 @@
+Regulations that devices on a network follows to keep in check. Data packages and how they are being sent.
