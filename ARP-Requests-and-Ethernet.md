@@ -25,5 +25,3 @@
 - ARP was not made for IPv6
 
 - ARP cache is saved ARP requests and replies. Much faster than requesting each time. Can clear out after not being used for a while
-
--
