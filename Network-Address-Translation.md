@@ -1,0 +1,15 @@
+- IP addresses are different from command prompt then if you Google it
+- Edge router takes care of private IP addresses to the public IP addresses
+- Request for NAT comes from inside of the private network
+- Port forwarding can bypass NAT
+- Private IP addresses can't be routed 
+- NAT is remapping 1 IP space to another by modifying network address information on IP headers
+- Has to keep track of switches for those IP addresses
+- Out of IP address
+- Can provide minimal security. Makes it more difficult to get in from the outside
+- IP masquerading is a private source IP address that is changed to a public IP address
+- IP masquerading can only happen if the conversation starts from in the inside. Cannot directly hack in
+- Port address translation(PAT) internal address is fixed and gets ONE external address that is assigned to a port
+- PAT uses TCP
+- Layer 2 headers will get rewritten
+- Layer 3 headers will get rewritten mostly only for NAT
