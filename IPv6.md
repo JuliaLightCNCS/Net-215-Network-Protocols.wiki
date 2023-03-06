@@ -1,0 +1,12 @@
+- More addresses(enough to cover all of the atoms except for dark matter)
+- IPv5 didn't fix much
+- Connectionless 
+- Same (mostly) hardware/protocols and layers as IPv4
+- IPv6 has 128 bits instead of 32
+- Has to have destination and source in the header. Source comes first
+- Constant format 40-byte base header
+- Colon hexadecimal notation(can omit leading 0s and can only do it once)
+- Hop count is like the Time of life (TOL)
+- Have to be used in certain orders
+- MAC addresses are unique(48 bits long with FF FE in the middle)
+- the MAC address is stuck on at the end of the IPv6 addresses
