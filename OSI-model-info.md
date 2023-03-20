@@ -1,18 +1,18 @@
-Layer 4-7 software
+_Layer 4-7 software_
 
-Layer 3 software and hardware
+_Layer 3 software and hardware_
 
-Layer 2 hardware
+_Layer 2 hardware_
 
-Layer 1 anything with a electromagnetic field
+_Layer 1 anything with a electromagnetic field_
 
-Layer 1 - Physical
+Layer 1 - Physical - exists to move bits between devices - electromagnetic waves - hubs, network interface cards
 
-Layer 2 - Data Link
+Layer 2 - Data Link - addressing and devices - MAC addresses(48 bit number) - switches, bridges 
 
-Layer 3 - Network
+Layer 3 - Network - looking for best route - IP addresses(or logical addresses) - routers
 
-Layer 4 - Transport
+Layer 4 - Transport - TCPIP - deals with packets and packet loss
 
 Layer 5 - Session
 
