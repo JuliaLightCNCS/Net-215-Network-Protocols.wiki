@@ -1,0 +1,17 @@
+- Can send and receive things with missing parts
+- Provides ports for transport layer addressing
+- Does not a connection between devices (connectionless)
+- Does not promise full data delivery
+- Does not care if receiver is ready for it or not
+- Simple and fast
+- 32 bit headers
+- Doesn't have much flow control
+- Doesn't care if data gets lost(EX. watching video)
+- Ports and sockets
+- Layer 4 addressing
+- Ports and sockets enable many functions to run simultaneously on an IP device
+- Multiplexing is data that belongs to many different things stored in the same place and de-multiplexing makes sure that the data gets to the right place
+- 16 bit fields for 65535 possible ports
+- Ephemeral is a self assigned port
+- Sockets were set up uses IP address and port. EX. if the IP address was 172.16.10.2 and the port was 80 it would be 172.16.10.2:80 and a pair is if you have two sockets
+- A lot easier than TCP
