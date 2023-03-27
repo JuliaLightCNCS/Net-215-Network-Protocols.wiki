@@ -8,7 +8,7 @@ _Layer 1 anything with a electromagnetic field_
 
 Layer 1 - Physical - exists to move bits between devices - electromagnetic waves - hubs, network interface cards
 
-Layer 2 - Data Link - addressing and devices - MAC addresses(48 bit number) - switches, bridges 
+Layer 2 - Data Link - addressing and devices - MAC addresses(48 bit number) - switches, bridges, broadcasts
 
 Layer 3 - Network - looking for best route - IP addresses(or logical addresses) - routers
 
