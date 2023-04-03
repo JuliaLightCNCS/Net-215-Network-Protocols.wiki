@@ -1,0 +1,15 @@
+- DNS stands for domain name system
+- Root sever(first), top level domain server(second), authoritative servers(third)
+- DNS operates over UDP
+- DNS primarily used UDP port 53
+- DNS is a request reply protocol
+- Root servers are 13 named authoritative
+- Top level domains are responsible for things like .com .net .gov
+- Authoritative servers is what is before the .com .net or .gov
+- Name(fully qualified domain name)
+- TTL is time to live(time in seconds when you should be caching a result
+- Type (type of record)
+- Value is the value of the IP that DNS is looking for
+- Recursive finds the most important docs and sends them to the client for what they are calling
+- Keep local cache
+- TTL is the expiration date
