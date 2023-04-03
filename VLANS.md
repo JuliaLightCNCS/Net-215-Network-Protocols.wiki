@@ -1,0 +1,10 @@
+- A VLAN is a group of devices on one or more LANs that are configured to talk to each other as if they were attached
+- VLANS define broadcast domains on layer 2
+- Traffic cannot go directly to another VLAN in a switch or different ones
+- Trunk ports - multiple connections
+- Access ports - single work station
+- VLANS must be routed
+- 12 bits for VLAN IP
+- Ethernet ports don't have VLAN tags
+- IEEE 802.1Q ether type(and other information in the header) 32 bit header
+- Tag protocol identifier is set to find the frame
