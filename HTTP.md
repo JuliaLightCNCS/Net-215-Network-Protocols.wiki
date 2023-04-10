@@ -1,0 +1,17 @@
+- HTML(Hypertext Markup Language) requires the browser to interpret the HTML how it see fit
+- To uniquely identify a website(URL)
+- Cookies is an identifier for websites to computer
+- Transferring files is better to use FTP on browser because of efficiency 
+- The URL wont require a port number but will use DNS to find a port. If it can't find a port it will use port 80
+- HTTP on its own is stateless
+- The first part is the protocol(scheme) the middle part is the IP address(location) and the last part is the identifier
+- Absolute paths will always include protocol and the full server ID including for example www.
+- Relative paths will only point to a file or a file path 
+- URLs start with a web route directory 
+- Cannot access whole route file system
+- HTTP is a request and response messaging system
+- Followed by 200 means it's good
+- Cache response
+- Post messages are slightly more secure
+- For messages are slightly less secure
+- 1xx,3xx,4xx,5xx are all error messages
