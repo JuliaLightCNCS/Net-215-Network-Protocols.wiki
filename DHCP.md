@@ -7,7 +7,7 @@
 - Re-bind is when the client takes an IP address from anywhere else
 - Renewal time period is at 50% of lease period
 - Re-bind if server doesn't respond at 87.5% of the lease period it will send out requests to get a new IP address
-- A lease will last as long as the place needs it to be
+- A lease will last as long as the owner needs it to be
 - NAK is when the client refuses the offer
 - Unconfigured clients don't have any IP configuration
 - Broadcasts are layer 2
