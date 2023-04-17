@@ -15,3 +15,7 @@
 - Post messages are slightly more secure
 - For messages are slightly less secure
 - 1xx,3xx,4xx,5xx are all error messages
+- GET and POST
+- POST is a bit more secure
+- Captured HTTP can be read by anyone
+- GET can be Cached and stayed in browser history
