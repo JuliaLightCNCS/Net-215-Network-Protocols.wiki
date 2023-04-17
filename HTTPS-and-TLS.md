@@ -1,0 +1,13 @@
+- HTTPS is secure
+- Cryptography is the key and lock for data
+- Algorithm is a step-by-step procedure 
+- Key is a piece of information that determines what the functional output is
+- Hash takes a piece of data and makes a signature for it
+- The A in CIA is not authentication. It is availability
+- Symmetric encryption is fast and effective. The problem is how can both parties get the key
+- Asymmetric encryption can have a public key that anyone can use. The problem is that it's difficult to use
+- Transport layer security (tls) Layer 6 protocol
+- Uses both symmetric and asymmetric
+- Asymmetric encryption is 1,000x more computer power than symmetric
+- IP addresses, Ports, relative size of the files, the DNS requests are not encrypted
+- Certificate Authorities is the entity that issue digital certificates to organizations
