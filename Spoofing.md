@@ -17,3 +17,5 @@
 - Dynamic Arp Inspection(DAI) can go to layer 4 and looks at DHCP
 
 - DAI relies on DHCP snooping
+
+- MAC spoofing and ARP spoofing are different
